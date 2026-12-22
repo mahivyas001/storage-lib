@@ -5,7 +5,11 @@ Reusable, framework-agnostic Python cloud file storage library using the Adapter
 ## Installation
 
 ```powershell
-pip install -e "c:\projects\storage-lib[dev]"
+# Local editable install (inside this repo)
+pip install -e ".[dev]"
+
+# External app install from GitHub
+pip install git+https://github.com/mahivyas001/storage-lib.git
 ```
 
 ## Usage
